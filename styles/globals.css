@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { background: #FCF8F0; overflow-x: hidden; }
+::selection { background: rgba(196,162,101,0.25); }
+img { max-width: 100%; }
+button { -webkit-tap-highlight-color: transparent; }
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cat-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+.cat-scroll::-webkit-scrollbar { display: none; }
